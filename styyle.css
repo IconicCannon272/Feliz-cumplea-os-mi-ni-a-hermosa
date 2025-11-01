@@ -1,0 +1,178 @@
+/* Fuente romántica */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+/* Fondo */
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(180deg, #f9c5d1, #f8a1c4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: 'Great Vibes', cursive;
+}
+
+/* Confeti animado */
+body::before, body::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(white 1px, transparent 1px),
+                    radial-gradient(#ffcce7 2px, transparent 2px),
+                    radial-gradient(#ff8fab 2px, transparent 2px);
+  background-size: 40px 40px, 60px 60px, 80px 80px;
+  animation: confetti 10s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes confetti {
+  from { background-position: 0 0, 0 0, 0 0; }
+  to { background-position: 0 1000px, 0 800px, 0 600px; }
+}
+
+/* Contenedor */
+.container {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* Texto principal */
+.Happy__Birthday {
+  color: #c2185b;
+  font-size: 3.5em;
+  font-weight: 700;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.7);
+  margin-top: 40px;
+  animation: fadeIn 2s ease-in-out, glow 2s ease-in-out infinite alternate;
+}
+
+/* Animación de brillo */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #ff80ab, 0 0 20px #ff4081; }
+  to { text-shadow: 0 0 20px #fff, 0 0 30px #ff80ab; }
+}
+
+/* Pastel */
+.cake {
+  position: relative;
+  width: 150px;
+  height: 100px;
+  margin: 0 auto;
+}
+
+.plate {
+  width: 160px;
+  height: 10px;
+  background: #fff;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 0;
+  left: -5px;
+}
+
+.layer {
+  position: absolute;
+  width: 150px;
+  height: 30px;
+  border-radius: 5px;
+  left: 0;
+}
+
+.layer1 {
+  bottom: 10px;
+  background: #8b4513;
+}
+
+.layer2 {
+  bottom: 40px;
+  background: #a0522d;
+}
+
+.icing {
+  position: absolute;
+  width: 150px;
+  height: 20px;
+  background: #fff;
+  top: 10px;
+  border-radius: 5px 5px 0 0;
+}
+
+/* Vela */
+.candle {
+  position: absolute;
+  width: 10px;
+  height: 40px;
+  background: #fff;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 5px;
+}
+
+/* Llama */
+.flame {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  width: 10px;
+  height: 15px;
+  background: radial-gradient(ellipse at center, #ff0, #ffa500);
+  border-radius: 50%;
+  transform: translateX(-50%);
+  animation: flicker 0.2s infinite;
+}
+
+@keyframes flicker {
+  0% { transform: translateX(-50%) scale(1); opacity: 1; }
+  50% { transform: translateX(-50%) scale(1.1); opacity: 0.8; }
+  100% { transform: translateX(-50%) scale(1); opacity: 1; }
+}
+
+/* Corazones flotando */
+.hearts {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 1;
+}
+
+.hearts span {
+  position: absolute;
+  font-size: 2em;
+  animation: float 6s linear infinite;
+  opacity: 0.8;
+}
+
+.hearts span:nth-child(1) { left: 20%; animation-delay: 0s; }
+.hearts span:nth-child(2) { left: 40%; animation-delay: 1s; }
+.hearts span:nth-child(3) { left: 60%; animation-delay: 2s; }
+.hearts span:nth-child(4) { left: 80%; animation-delay: 3s; }
+.hearts span:nth-child(5) { left: 50%; animation-delay: 4s; }
+
+@keyframes float {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-500px) scale(1.3); opacity: 0; }
+}
+
+/* Mensaje romántico */
+.love-message {
+  color: #d81b60;
+  font-size: 1.5em;
+  margin-top: 20px;
+  max-width: 700px;
+  line-height: 1.5;
+  text-shadow: 1px 1px 3px rgba(255, 255, 255, 0.7);
+  animation: fadeIn 3s ease-in-out;
+  margin-left: auto;
+  margin-right: auto;
+  }
